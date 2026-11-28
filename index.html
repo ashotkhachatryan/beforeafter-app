@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Before &amp; After – Compare your photos side by side</title>
+  <meta name="description" content="Before & After is a simple iPhone app for creating beautiful side-by-side photo comparisons. Pick two photos, frame them with pinch and drag, and save a high-resolution comparison to Photos.">
+  <meta name="theme-color" content="#bf4dbf">
+  <meta property="og:title" content="Before & After – Compare your photos side by side">
+  <meta property="og:description" content="Create beautiful side-by-side photo comparisons on your iPhone in seconds.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Reusable SVG symbols -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-stack" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/><circle cx="8.5" cy="12.5" r="1.5"/><path d="m17 17-4-4-8 8"/>
+    </symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 4 4 8l4 4"/><path d="M4 8h16"/><path d="m16 12 4 4-4 4"/><path d="M20 16H4"/>
+    </symbol>
+    <symbol id="i-portrait" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="3" width="10" height="18" rx="2"/></symbol>
+    <symbol id="i-square" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/></symbol>
+    <symbol id="i-landscape" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+    </symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/>
+    </symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+    </symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3-.79-1.55.02-2.97.9-3.77 2.28-1.6 2.78-.41 6.9 1.15 9.16.77 1.1 1.68 2.34 2.87 2.3 1.15-.05 1.59-.75 2.98-.75 1.39 0 1.78.75 3 .72 1.24-.02 2.03-1.12 2.78-2.23.88-1.28 1.24-2.52 1.26-2.59-.03-.01-2.41-.93-2.43-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.68-1.1 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.29z"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-icon"><svg width="20" height="20"><use href="#i-stack"/></svg></span>
+        Before &amp; After
+      </a>
+      <ul class="nav-links">
+        <li class="hide-sm"><a href="#features">Features</a></li>
+        <li class="hide-sm"><a href="#how">How it works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> Free iPhone app</span>
+          <h1>Show the change.<br><span class="gradient-text">Side by side.</span></h1>
+          <p class="lead">Before &amp; After turns two photos into one clean, high-resolution comparison. Pick your shots, frame them perfectly, and save to Photos in seconds.</p>
+          <div class="hero-actions">
+            <!-- TODO: replace href with the App Store link once the app is live -->
+            <a class="btn btn-appstore" href="#" aria-label="Download on the App Store">
+              <svg width="26" height="26"><use href="#i-apple"/></svg>
+              <div><small>Coming soon on the</small><span>App Store</span></div>
+            </a>
+            <a class="btn btn-secondary" href="#features">See features</a>
+          </div>
+          <p class="hero-note">Works offline. No account. No tracking.</p>
+        </div>
+
+        <div>
+          <div class="phone-wrap">
+            <div class="phone">
+              <div class="screen">
+                <div class="notch"></div>
+                <div class="app-header">
+                  <svg width="30" height="30" style="color:var(--accent)"><use href="#i-stack"/></svg>
+                  <div>
+                    <strong>Before &amp; After</strong>
+                    <small>Compare your photos side by side</small>
+                  </div>
+                </div>
+                <div class="ratio-row" role="group" aria-label="Aspect ratio">
+                  <button class="ratio-btn" data-ratio="portrait" aria-label="Portrait"><svg width="20" height="20"><use href="#i-portrait"/></svg></button>
+                  <button class="ratio-btn active" data-ratio="square" aria-label="Square"><svg width="20" height="20"><use href="#i-square"/></svg></button>
+                  <button class="ratio-btn" data-ratio="landscape" aria-label="Landscape"><svg width="20" height="20"><use href="#i-landscape"/></svg></button>
+                </div>
+
+                <div class="compare-area">
+                  <div class="compare" id="compare" data-ratio="square">
+                    <!-- Before: a sad little sprout -->
+                    <div class="pane" data-label="Before">
+                      <svg viewBox="0 0 100 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <rect width="100" height="200" fill="#c9c3bd"/>
+                        <rect y="130" width="100" height="70" fill="#a8a097"/>
+                        <path d="M50 128 C49 116 51 108 50 100" stroke="#8a8a5c" stroke-width="2.5" fill="none"/>
+                        <path d="M50 108 C42 108 38 114 38 118 C45 118 49 114 50 108z" fill="#9a9a66"/>
+                        <path d="M50 102 C57 100 60 104 62 110 C55 110 51 107 50 102z" fill="#8f8f5e"/>
+                        <path d="M34 128 h32 l-5 30 h-22z" fill="#8b6f5c"/>
+                        <rect x="31" y="124" width="38" height="7" rx="2" fill="#7a604f"/>
+                      </svg>
+                      <span class="pane-label">Before</span>
+                    </div>
+                    <!-- After: a happy, lush plant -->
+                    <div class="pane" data-label="After">
+                      <svg viewBox="0 0 100 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <defs>
+                          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#ffe3f0"/><stop offset="1" stop-color="#f3dcff"/>
+                          </linearGradient>
+                        </defs>
+                        <rect width="100" height="200" fill="url(#sky)"/>
+                        <circle cx="78" cy="36" r="12" fill="#ffd166"/>
+                        <rect y="130" width="100" height="70" fill="#e9c8f0"/>
+                        <path d="M50 128 C50 105 48 85 50 60" stroke="#2f8f4e" stroke-width="3" fill="none"/>
+                        <path d="M50 110 C34 112 22 100 20 88 C36 86 47 96 50 110z" fill="#3fb565"/>
+                        <path d="M50 98 C66 100 78 88 80 76 C64 74 53 84 50 98z" fill="#36a85b"/>
+                        <path d="M50 80 C38 78 30 66 31 56 C43 58 50 68 50 80z" fill="#4cc472"/>
+                        <path d="M50 70 C60 66 66 56 65 46 C55 50 50 60 50 70z" fill="#45bb6b"/>
+                        <circle cx="50" cy="56" r="6" fill="#ff7ab0"/>
+                        <circle cx="50" cy="56" r="2.4" fill="#ffd166"/>
+                        <path d="M34 128 h32 l-5 30 h-22z" fill="#d9734e"/>
+                        <rect x="31" y="124" width="38" height="7" rx="2" fill="#c4613f"/>
+                      </svg>
+                      <span class="pane-label">After</span>
+                    </div>
+                  </div>
+                  <button class="swap-btn" id="swap" aria-label="Swap photos"><svg width="22" height="22"><use href="#i-swap"/></svg></button>
+                </div>
+
+                <div class="save-btn"><svg width="16" height="16"><use href="#i-download"/></svg> Save Comparison</div>
+              </div>
+            </div>
+          </div>
+          <p class="mockup-hint">Try it: tap the ratio buttons or the swap button.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker gradient-text">Features</span>
+          <h2>Everything you need, nothing you don't</h2>
+          <p>A focused tool that does one thing well: making your progress impossible to miss.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24"><use href="#i-stack"/></svg></div>
+            <h3>Side-by-side comparison</h3>
+            <p>Place your before and after photos next to each other in a single, perfectly balanced image.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24"><use href="#i-square"/></svg></div>
+            <h3>Three layouts</h3>
+            <p>Choose portrait, square or landscape to fit Instagram posts, Stories, or anything in between.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24"><use href="#i-hand"/></svg></div>
+            <h3>Pinch &amp; drag to frame</h3>
+            <p>Zoom and reposition each photo independently so the details line up exactly where you want them.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24"><use href="#i-swap"/></svg></div>
+            <h3>One-tap swap</h3>
+            <p>Picked them in the wrong order? Swap the photos instantly — framing comes along for the ride.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24"><use href="#i-reset"/></svg></div>
+            <h3>Reset or clear anytime</h3>
+            <p>Snap a photo back to its original framing, or clear it and choose another with a single tap.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24"><use href="#i-download"/></svg></div>
+            <h3>High-resolution export</h3>
+            <p>Comparisons are rendered at 3000&nbsp;px tall and saved straight to your Photos library.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker gradient-text">How it works</span>
+          <h2>Three steps. About ten seconds.</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3>Pick your photos</h3>
+            <p>Tap the Before and After panels to choose two photos from your library.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3>Frame them</h3>
+            <p>Choose a layout, then pinch and drag each photo until everything lines up.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3>Save &amp; share</h3>
+            <p>Tap Save Comparison and your image lands in Photos, ready to post anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use cases -->
+    <section class="alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker gradient-text">Made for</span>
+          <h2>Any transformation worth showing</h2>
+        </div>
+        <div class="chips">
+          <span class="chip">🏋️ Fitness progress</span>
+          <span class="chip">🏠 Home renovations</span>
+          <span class="chip">💇 Hair &amp; beauty</span>
+          <span class="chip">🌱 Gardening</span>
+          <span class="chip">🎨 Photo edits</span>
+          <span class="chip">🧹 Cleaning &amp; detailing</span>
+          <span class="chip">🚗 Car restorations</span>
+          <span class="chip">🐶 Pets growing up</span>
+          <span class="chip">🦷 Smile makeovers</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section>
+      <div class="container">
+        <div class="privacy-band">
+          <div class="shield"><svg width="36" height="36"><use href="#i-lock"/></svg></div>
+          <div>
+            <h2>Your photos stay on your phone</h2>
+            <p>Everything happens on-device. Before &amp; After has no accounts, no servers, no analytics and no ads. We never see your photos.</p>
+          </div>
+          <a class="btn" href="privacy.html">Privacy policy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker gradient-text">FAQ</span>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Is Before &amp; After free?</summary>
+            <p>Yes. The app is free to download and use.</p>
+          </details>
+          <details>
+            <summary>Do my photos get uploaded anywhere?</summary>
+            <p>No. Photos are loaded, edited and rendered entirely on your device. The app has no servers and does not collect any data.</p>
+          </details>
+          <details>
+            <summary>Why does the app ask for Photos access?</summary>
+            <p>When you tap Save Comparison, the app needs permission to add the finished image to your Photos library. Photos you pick are selected through Apple's private photo picker, so the app only sees the images you choose.</p>
+          </details>
+          <details>
+            <summary>What size are the saved images?</summary>
+            <p>Comparisons are exported at 3000 pixels tall, with the width depending on the layout you choose — plenty of detail for social media or printing.</p>
+          </details>
+          <details>
+            <summary>Can I save just one photo?</summary>
+            <p>Yes. If only one panel has a photo, Save will store that single image to your library.</p>
+          </details>
+          <details>
+            <summary>I found a bug or have an idea. How do I reach you?</summary>
+            <p>We'd love to hear from you! Use the <a href="#contact">contact form</a> below and we'll get back to you as soon as we can.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker gradient-text">Contact</span>
+          <h2>Get in touch</h2>
+          <p>Questions, feedback, bug reports or feature requests — send us a message.</p>
+        </div>
+
+        <div class="contact-card">
+          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="cd5922fa-cc89-4b77-981a-ba0b56f53a6c">
+            <input type="hidden" name="from_name" value="Before & After Website">
+            <!-- Honeypot spam protection -->
+            <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic">
+                <option>General question</option>
+                <option>Bug report</option>
+                <option>Feature request</option>
+                <option>Feedback</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="How can we help?"></textarea>
+            </div>
+
+            <button class="btn btn-primary" type="submit" id="submit-btn">Send message</button>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Ashot Khachatryan. All rights reserved.</span>
+      <nav class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="#faq">Support</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
